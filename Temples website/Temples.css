@@ -1,0 +1,222 @@
+header{
+
+}
+body{
+    background-color: rgb(239, 180, 71);
+}
+h1{
+    font-size: 45px;
+    text-align: center;
+    font-family:cursive;
+    margin-bottom:4px;
+}
+.caption{
+    font-size: 14px;
+    text-align: center;
+    margin-top: 0;
+    font-style: italic;
+}
+img{
+    border-radius: 10px;
+}
+.box{
+    background-color: white;
+    width: 260px;
+    height: 330px;
+    margin: 30px auto;
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: 14px 15px rgb(235, 119, 77);
+}
+.Temples{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 20px;
+    box-sizing: border-box;
+    grid-template-rows:max-content;
+}
+div{
+    white-space: 45px;
+}
+.Kondagattu{
+      max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.srilakshminarayanigoldentemple{
+    max-width: 900px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.goldentemple{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.Ramappatemple{
+     max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.PadmanabhaswamyTemple{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.PadmanabhaswamyTemple img{
+    align-items: center;
+}
+.karnimata{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.Rajeshwara{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.Nageswara{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.konark{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.Somnath{
+     max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.KalighatMandir{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.Mahabalipuram{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.Swarnagiri{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.Raghunathji{
+    max-width: 800px;      
+      margin: 40px auto;     
+      padding: 20px;
+      background: #fff3cd;   
+      border-radius: 45px;   
+      line-height: 1.6;      
+      font-size: 18px;       
+      text-align: justify;   
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+nav{
+    font-size: 27px;
+}
+
+nav{
+    text-align: center;
+}
+nav a{
+    margin: 0 18px;
+    padding: 8px;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 25px;
+    color: rgb(241, 84, 84);
+}
+nav a:hover{
+    background-color: red;
+    color: white;
+}
+a{
+    text-decoration: none;
+}
